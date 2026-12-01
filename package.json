@@ -57,7 +57,7 @@
     "date-fns": "^4.4.0",
     "dotted-map": "^3.1.0",
     "embla-carousel-react": "^8.6.0",
-    "framer-motion": "^13.1.0",
+    "framer-motion": "^14.14.0",
     "input-otp": "^1.4.2",
     "mini-svg-data-uri": "^1.4.4",
     "motion": "^13.1.0",
