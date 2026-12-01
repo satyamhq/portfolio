@@ -53,6 +53,7 @@ function resolveIcon(candidates: string[]): IconSvgElement {
 function createIcon(...candidates: string[]): LucideIcon {
   const resolvedIcon = resolveIcon(candidates);
 
+  // biome-ignore lint/correctness/noComponentHookFactories: Module-level icon factory binds a fixed icon definition at initialization time.
   const Icon = React.forwardRef<SVGSVGElement, IconProps>(
     (
       { color = "currentColor", size = 24, strokeWidth = 1.5, ...props },
